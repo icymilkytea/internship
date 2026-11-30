@@ -1,0 +1,244 @@
+<mxfile host="Electron">
+  <diagram name="Сторінка-1" id="xzlLKljhz9zTajE_vl4o">
+    <mxGraphModel dx="1722" dy="540" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Учет заявлений обучающихся" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.183;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;" target="8JMhoW7GH9PKHcOt3thw-1" value="Декан">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="361.96" y="390" as="sourcePoint" />
+            <mxPoint x="440" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.183;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="389" as="sourcePoint" />
+            <mxPoint x="440.04" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-11" connectable="0" parent="8JMhoW7GH9PKHcOt3thw-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="ИС" vertex="1">
+          <mxGeometry relative="1" x="0.2" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-4" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.183;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;Секретарь">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="399.98" y="389" as="sourcePoint" />
+            <mxPoint x="400.02000000000004" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.183;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;" value="Обращение&amp;nbsp;&lt;div&gt;обучающегося&lt;/div&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="0.371" y="-2" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-106" y="534" as="sourcePoint" />
+            <mxPoint x="144.04000000000002" y="534" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.183;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;" value="Полномочия деканата">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="89.96" y="200" as="sourcePoint" />
+            <mxPoint x="340" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-7" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.163;entryY=-0.033;entryDx=0;entryDy=0;entryPerimeter=0;" target="8JMhoW7GH9PKHcOt3thw-1" value="Регламент учета&lt;div&gt;заявлений&amp;nbsp;&lt;/div&gt;&lt;div&gt;обучающихся&lt;/div&gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="360" y="20" as="sourcePoint" />
+            <mxPoint x="540.04" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-8" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.163;entryY=-0.033;entryDx=0;entryDy=0;entryPerimeter=0;" value="Положение&amp;nbsp;&lt;div&gt;о факультете&lt;/div&gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="22" as="sourcePoint" />
+            <mxPoint x="440" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="Отчет по периоду">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="459.99999999999955" y="233" as="sourcePoint" />
+            <mxPoint x="740" y="233" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="Отчет по заявлению">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="460" y="248" as="sourcePoint" />
+            <mxPoint x="740" y="248" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Прием, регистрация и передача заявления" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="515" as="geometry" />
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Контроль сроков рассмотрения" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="623" as="geometry" />
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Рассмотрение и формирование отчетности" vertex="1">
+          <mxGeometry height="60" width="120" x="541" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-28" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8JMhoW7GH9PKHcOt3thw-24" value="Зарегистрированное&amp;nbsp;&lt;div&gt;заявление&lt;/div&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="0.0106" as="geometry">
+            <Array as="points">
+              <mxPoint x="302.8" y="546" />
+              <mxPoint x="302.8" y="653" />
+            </Array>
+            <mxPoint x="259" y="546" as="sourcePoint" />
+            <mxPoint x="309" y="496" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-29" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0106" as="geometry">
+            <Array as="points">
+              <mxPoint x="503.8" y="653" />
+              <mxPoint x="503.8" y="760" />
+            </Array>
+            <mxPoint x="460" y="653" as="sourcePoint" />
+            <mxPoint x="541" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-30" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Полномочия&amp;nbsp;&lt;div&gt;деканата&lt;/div&gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-57.34" y="568.62" as="sourcePoint" />
+            <mxPoint x="139.48" y="565.17" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-31" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.183;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;" value="Обращение&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;обучающегося&lt;/span&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="0.0926" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="89.96000000000001" y="236" as="sourcePoint" />
+            <mxPoint x="340" y="236" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-32" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.163;entryY=-0.033;entryDx=0;entryDy=0;entryPerimeter=0;" value="Регламент учета&lt;div&gt;заявлений&amp;nbsp;&lt;/div&gt;&lt;div&gt;обучающихся&lt;/div&gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="175" y="406.4" as="sourcePoint" />
+            <mxPoint x="175" y="515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-33" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.163;entryY=-0.033;entryDx=0;entryDy=0;entryPerimeter=0;" value="Положение&amp;nbsp;&lt;div&gt;о факультете&lt;/div&gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="436" y="409.6" as="sourcePoint" />
+            <mxPoint x="436" y="623" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-34" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.001" as="geometry">
+            <Array as="points">
+              <mxPoint x="375" y="423.2" />
+            </Array>
+            <mxPoint x="178.2" y="423.2" as="sourcePoint" />
+            <mxPoint x="375" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-35" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2072" as="geometry">
+            <Array as="points">
+              <mxPoint x="570.8" y="423" />
+            </Array>
+            <mxPoint x="374" y="423" as="sourcePoint" />
+            <mxPoint x="570.8" y="723.2" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-36" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="Отчет по заявлению">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="661" y="783" as="sourcePoint" />
+            <mxPoint x="807" y="783" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-37" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="Отчет по периоду">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="661" y="765" as="sourcePoint" />
+            <mxPoint x="808.6" y="765" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-38" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.183;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;" value="Декан">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="571" y="924" as="sourcePoint" />
+            <mxPoint x="571.04" y="785" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-39" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Секретарь&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry height="50" relative="1" width="50" x="-0.7079" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="171" y="924" as="sourcePoint" />
+            <mxPoint x="171" y="577.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-40" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.183;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="231.8" y="925.6" as="sourcePoint" />
+            <mxPoint x="234.03999999999996" y="576" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-41" connectable="0" parent="8JMhoW7GH9PKHcOt3thw-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="ИС" vertex="1">
+          <mxGeometry relative="1" x="0.6796" y="-2" as="geometry">
+            <mxPoint x="11" y="238" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-42" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="8JMhoW7GH9PKHcOt3thw-24" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0107" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="901.6" />
+            </Array>
+            <mxPoint x="571.9" y="901.6" as="sourcePoint" />
+            <mxPoint x="322" y="859" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-43" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0175" as="geometry">
+            <Array as="points">
+              <mxPoint x="428.4" y="911.6" />
+            </Array>
+            <mxPoint x="231" y="911.6" as="sourcePoint" />
+            <mxPoint x="428.4" y="685.6" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8JMhoW7GH9PKHcOt3thw-44" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.643;entryY=0.983;entryDx=0;entryDy=0;entryPerimeter=0;" target="8JMhoW7GH9PKHcOt3thw-26" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.3509" as="geometry">
+            <Array as="points">
+              <mxPoint x="618.2" y="912" />
+            </Array>
+            <mxPoint x="429.4" y="912" as="sourcePoint" />
+            <mxPoint x="618.2" y="788.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ER0qLuncG3IWZpXlATtx-1" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="Отчет по обучающимся">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="460" y="218" as="sourcePoint" />
+            <mxPoint x="740.0000000000005" y="218" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ER0qLuncG3IWZpXlATtx-2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="Отчет по ответственному сотруднику">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="461" y="205" as="sourcePoint" />
+            <mxPoint x="741.0000000000005" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ER0qLuncG3IWZpXlATtx-3" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="Отчет по статусам">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="461" y="192" as="sourcePoint" />
+            <mxPoint x="741.0000000000005" y="192" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ER0qLuncG3IWZpXlATtx-4" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="Отчет по статусам">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="503" y="653" as="sourcePoint" />
+            <mxPoint x="804.31" y="652.24" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ER0qLuncG3IWZpXlATtx-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="Отчет по отв.сотруднику">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="661" y="746" as="sourcePoint" />
+            <mxPoint x="808.6" y="746" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ER0qLuncG3IWZpXlATtx-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="Отчет по обучающимся">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="661" y="730" as="sourcePoint" />
+            <mxPoint x="808.6" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
