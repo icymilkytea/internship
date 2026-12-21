@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CommandInterface xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<SubsystemsVisibility>
+		<Subsystem name="Subsystem.РегистрацияЗаявлений">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.Администратор">true</xr:Value>
+				<xr:Value name="Role.Секретарь">true</xr:Value>
+				<xr:Value name="Role.Методист">true</xr:Value>
+				<xr:Value name="Role.Декан">true</xr:Value>
+			</Visibility>
+		</Subsystem>
+		<Subsystem name="Subsystem.РассмотрениеИСогласование">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.Администратор">true</xr:Value>
+				<xr:Value name="Role.Секретарь">true</xr:Value>
+				<xr:Value name="Role.Методист">true</xr:Value>
+				<xr:Value name="Role.Декан">true</xr:Value>
+			</Visibility>
+		</Subsystem>
+		<Subsystem name="Subsystem.ИсполнениеИКонтроль">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.Администратор">true</xr:Value>
+				<xr:Value name="Role.Секретарь">true</xr:Value>
+				<xr:Value name="Role.Методист">true</xr:Value>
+				<xr:Value name="Role.Декан">true</xr:Value>
+			</Visibility>
+		</Subsystem>
+		<Subsystem name="Subsystem.СозданиеОтчетности">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.Администратор">true</xr:Value>
+				<xr:Value name="Role.Секретарь">true</xr:Value>
+				<xr:Value name="Role.Методист">true</xr:Value>
+				<xr:Value name="Role.Декан">true</xr:Value>
+			</Visibility>
+		</Subsystem>
+		<Subsystem name="Subsystem.НормативноСправочнаяИнформация">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.Администратор">true</xr:Value>
+				<xr:Value name="Role.Секретарь">false</xr:Value>
+				<xr:Value name="Role.Методист">true</xr:Value>
+				<xr:Value name="Role.Декан">false</xr:Value>
+			</Visibility>
+		</Subsystem>
+		<Subsystem name="Subsystem.НастройкаИАдминистрирование">
+			<Visibility>
+				<xr:Common>true</xr:Common>
+				<xr:Value name="Role.Администратор">true</xr:Value>
+				<xr:Value name="Role.Секретарь">false</xr:Value>
+				<xr:Value name="Role.Методист">false</xr:Value>
+				<xr:Value name="Role.Декан">false</xr:Value>
+			</Visibility>
+		</Subsystem>
+	</SubsystemsVisibility>
+	<SubsystemsOrder>
+		<Subsystem>Subsystem.РегистрацияЗаявлений</Subsystem>
+		<Subsystem>Subsystem.РассмотрениеИСогласование</Subsystem>
+		<Subsystem>Subsystem.ИсполнениеИКонтроль</Subsystem>
+		<Subsystem>Subsystem.СозданиеОтчетности</Subsystem>
+		<Subsystem>Subsystem.НормативноСправочнаяИнформация</Subsystem>
+		<Subsystem>Subsystem.НастройкаИАдминистрирование</Subsystem>
+	</SubsystemsOrder>
+</CommandInterface>
