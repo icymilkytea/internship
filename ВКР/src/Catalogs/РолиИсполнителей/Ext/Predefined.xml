@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="a8a4a9bf-e2ab-42db-bf2d-39ce67de96d3">
+		<Name>Секретарь</Name>
+		<Code>000000001</Code>
+		<Description>Секретарь деканата</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="61ab1eaf-d0a4-4753-9a72-bb5bcff0ff68">
+		<Name>Методист</Name>
+		<Code>000000002</Code>
+		<Description>Методист</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="732f5a65-1975-4e3d-a437-55e11fd55b4b">
+		<Name>Декан</Name>
+		<Code>000000003</Code>
+		<Description>Декан</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

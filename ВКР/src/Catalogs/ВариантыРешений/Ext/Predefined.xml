@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="26ff87bf-772f-405a-8033-5fce9e970579">
+		<Name>Удовлетворено</Name>
+		<Code>000000001</Code>
+		<Description>Удовлетворено</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="03cb7f3e-711f-4c95-a4c6-aecbacbd9c04">
+		<Name>УдовлетвореноЧастично</Name>
+		<Code>000000002</Code>
+		<Description>Удовлетворено частично</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="ee27f879-de1b-40e4-aa1d-eb586c4ee6e8">
+		<Name>Отказано</Name>
+		<Code>000000003</Code>
+		<Description>Отказано</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="3724cf3d-6fe3-4f7d-994d-11cad4e1f696">
+		<Name>НаДоработку</Name>
+		<Code>000000004</Code>
+		<Description>На доработку</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

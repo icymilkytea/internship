@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="a5d24f25-45de-4865-8116-66763c3a2a83">
+		<Name>Зарегистрировано</Name>
+		<Code>000000001</Code>
+		<Description>Зарегистрировано</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="3d0d2de8-efa6-44f6-87f0-d97c0d21606a">
+		<Name>ОжидаютсяМатериалы</Name>
+		<Code>000000002</Code>
+		<Description>Ожидаются материалы</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="101f59ec-5307-4cb0-898c-e6a55f23dfca">
+		<Name>МатериалыПоступили</Name>
+		<Code>000000003</Code>
+		<Description>Материалы поступили</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="6d6385d4-34f3-4cd4-bc12-870d7bbae016">
+		<Name>НаРассмотрении</Name>
+		<Code>000000004</Code>
+		<Description>На рассмотрении</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="2b7e5742-c34c-4e16-a77c-18a3d7c44539">
+		<Name>НаДоработке</Name>
+		<Code>000000005</Code>
+		<Description>На доработке</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="fa4265da-49e0-443c-9d8b-cf639aedec6f">
+		<Name>Рассмотрено</Name>
+		<Code>000000006</Code>
+		<Description>Рассмотрено</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="f4b437a2-0978-40ca-89ef-1242b42d6e49">
+		<Name>РешениеИсполнено</Name>
+		<Code>000000007</Code>
+		<Description>Решение исполнено</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="dff274fa-618d-4ec1-bfdb-6d7594a4841c">
+		<Name>ОбучающийсяУведомлен</Name>
+		<Code>000000008</Code>
+		<Description>Обучающийся уведомлен</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="8d045132-9007-465b-9c34-786d558387c8">
+		<Name>НаОбжаловании</Name>
+		<Code>000000009</Code>
+		<Description>На обжаловании</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="8fb36a0d-3384-40e9-a0fb-bbceb51ce8d3">
+		<Name>Возвращено</Name>
+		<Code>000000010</Code>
+		<Description>Возвращено</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="9dac48e0-8ed3-493e-b687-c530c29f3e92">
+		<Name>ОтправленоВАрхив</Name>
+		<Code>000000011</Code>
+		<Description>Отправлено в архив</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

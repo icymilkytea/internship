@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Настройки учета</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаОрганизация" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Реквизиты печатных форм</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="ГруппаОрганизацияРасширеннаяПодсказка" id="8"/>
+			<ChildItems>
+				<InputField name="НаименованиеОрганизации" id="1">
+					<DataPath>НаборКонстант.НаименованиеОрганизации</DataPath>
+					<Width>60</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="НаименованиеОрганизацииКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НаименованиеОрганизацииРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="НаименованиеФакультета" id="4">
+					<DataPath>НаборКонстант.НаименованиеФакультета</DataPath>
+					<Width>60</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="НаименованиеФакультетаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеФакультетаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаСроки" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассмотрение заявлений</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<ExtendedTooltip name="ГруппаСрокиРасширеннаяПодсказка" id="19"/>
+			<ChildItems>
+				<InputField name="СрокРассмотренияПоУмолчанию" id="9">
+					<DataPath>НаборКонстант.СрокРассмотренияПоУмолчанию</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Срок рассмотрения по умолчанию, раб. дней</v8:content>
+						</v8:item>
+					</Title>
+					<Width>8</Width>
+					<ContextMenu name="СрокРассмотренияПоУмолчаниюКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="СрокРассмотренияПоУмолчаниюРасширеннаяПодсказка" id="11"/>
+				</InputField>
+				<InputField name="ПорогПредупреждения" id="12">
+					<DataPath>НаборКонстант.ПорогПредупреждения</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Предупреждать за, календарных дней</v8:content>
+						</v8:item>
+					</Title>
+					<Width>8</Width>
+					<ContextMenu name="ПорогПредупрежденияКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="ПорогПредупрежденияРасширеннаяПодсказка" id="14"/>
+				</InputField>
+				<InputField name="ПолучательЗаявленийПоУмолчанию" id="15">
+					<DataPath>НаборКонстант.ПолучательЗаявленийПоУмолчанию</DataPath>
+					<Width>40</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ПолучательЗаявленийПоУмолчаниюКонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="ПолучательЗаявленийПоУмолчаниюРасширеннаяПодсказка" id="17"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="НаборКонстант" id="1">
+			<Type>
+				<v8:Type>cfg:ConstantsSet</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>
