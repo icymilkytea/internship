@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаНомерДата" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="8"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<Width>12</Width>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<Width>16</Width>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаРеквизиты" id="31">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа реквизиты</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаРеквизитыРасширеннаяПодсказка" id="32"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаСлева" id="27">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа слева</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСлеваРасширеннаяПодсказка" id="28"/>
+					<ChildItems>
+						<InputField name="Заявление" id="9">
+							<DataPath>Объект.Заявление</DataPath>
+							<Width>38</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="ЗаявлениеКонтекстноеМеню" id="10"/>
+							<ExtendedTooltip name="ЗаявлениеРасширеннаяПодсказка" id="11"/>
+							<Events>
+								<Event name="OnChange">ЗаявлениеПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="Обучающийся" id="12">
+							<DataPath>Объект.Обучающийся</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Width>38</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="ОбучающийсяКонтекстноеМеню" id="13"/>
+							<ExtendedTooltip name="ОбучающийсяРасширеннаяПодсказка" id="14"/>
+						</InputField>
+						<InputField name="ВидЗаявления" id="15">
+							<DataPath>Объект.ВидЗаявления</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Width>38</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="ВидЗаявленияКонтекстноеМеню" id="16"/>
+							<ExtendedTooltip name="ВидЗаявленияРасширеннаяПодсказка" id="17"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаСправа" id="29">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа справа</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСправаРасширеннаяПодсказка" id="30"/>
+					<ChildItems>
+						<InputField name="Решение" id="18">
+							<DataPath>Объект.Решение</DataPath>
+							<Width>32</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="РешениеКонтекстноеМеню" id="19"/>
+							<ExtendedTooltip name="РешениеРасширеннаяПодсказка" id="20"/>
+						</InputField>
+						<InputField name="ИтогПересмотра" id="24">
+							<DataPath>Объект.ИтогПересмотра</DataPath>
+							<Width>32</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="ИтогПересмотраКонтекстноеМеню" id="25"/>
+							<ExtendedTooltip name="ИтогПересмотраРасширеннаяПодсказка" id="26"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ОписаниеЖалобы" id="21">
+			<DataPath>Объект.ОписаниеЖалобы</DataPath>
+			<Width>90</Width>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<Height>3</Height>
+			<VerticalStretch>false</VerticalStretch>
+			<MultiLine>true</MultiLine>
+			<ContextMenu name="ОписаниеЖалобыКонтекстноеМеню" id="22"/>
+			<ExtendedTooltip name="ОписаниеЖалобыРасширеннаяПодсказка" id="23"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ЖалобаНаРешение</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

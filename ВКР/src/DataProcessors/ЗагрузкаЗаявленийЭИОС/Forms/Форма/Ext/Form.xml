@@ -1,0 +1,312 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<Pages name="Страницы" id="40">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="41"/>
+			<ChildItems>
+				<Page name="СтраницаЗагрузка" id="42">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Загрузка заявлений</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="СтраницаЗагрузкаРасширеннаяПодсказка" id="43"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаЗагрузка" id="5">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа загрузка</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаЗагрузкаРасширеннаяПодсказка" id="6"/>
+							<ChildItems>
+								<Button name="ВыбратьФайл" id="1">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.ВыбратьФайл</CommandName>
+									<ExtendedTooltip name="ВыбратьФайлРасширеннаяПодсказка" id="2"/>
+								</Button>
+								<Button name="Загрузить" id="3">
+									<Type>UsualButton</Type>
+									<DefaultButton>true</DefaultButton>
+									<CommandName>Form.Command.Загрузить</CommandName>
+									<ExtendedTooltip name="ЗагрузитьРасширеннаяПодсказка" id="4"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ТекстФайла" id="7">
+							<DataPath>ТекстФайла</DataPath>
+							<TitleLocation>Top</TitleLocation>
+							<Width>100</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Height>8</Height>
+							<MultiLine>true</MultiLine>
+							<ContextMenu name="ТекстФайлаКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ТекстФайлаРасширеннаяПодсказка" id="9"/>
+						</InputField>
+						<LabelField name="Итог" id="10">
+							<DataPath>Итог</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<ContextMenu name="ИтогКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="ИтогРасширеннаяПодсказка" id="12"/>
+						</LabelField>
+						<Table name="Протокол" id="22">
+							<Representation>List</Representation>
+							<CommandBarLocation>None</CommandBarLocation>
+							<ReadOnly>true</ReadOnly>
+							<HeightInTableRows>6</HeightInTableRows>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<DataPath>Протокол</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПротоколКонтекстноеМеню" id="23"/>
+							<AutoCommandBar name="ПротоколКоманднаяПанель" id="24">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ПротоколРасширеннаяПодсказка" id="25"/>
+							<SearchStringAddition name="ПротоколСтрокаПоиска" id="26">
+								<AdditionSource>
+									<Item>Протокол</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПротоколСтрокаПоискаКонтекстноеМеню" id="27"/>
+								<ExtendedTooltip name="ПротоколСтрокаПоискаРасширеннаяПодсказка" id="28"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПротоколСостояниеПросмотра" id="29">
+								<AdditionSource>
+									<Item>Протокол</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПротоколСостояниеПросмотраКонтекстноеМеню" id="30"/>
+								<ExtendedTooltip name="ПротоколСостояниеПросмотраРасширеннаяПодсказка" id="31"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПротоколУправлениеПоиском" id="32">
+								<AdditionSource>
+									<Item>Протокол</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПротоколУправлениеПоискомКонтекстноеМеню" id="33"/>
+								<ExtendedTooltip name="ПротоколУправлениеПоискомРасширеннаяПодсказка" id="34"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ПротоколИдентификатор" id="13">
+									<DataPath>Протокол.Идентификатор</DataPath>
+									<Width>24</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<ContextMenu name="ПротоколИдентификаторКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="ПротоколИдентификаторРасширеннаяПодсказка" id="15"/>
+								</LabelField>
+								<LabelField name="ПротоколРезультат" id="16">
+									<DataPath>Протокол.Результат</DataPath>
+									<Width>14</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<ContextMenu name="ПротоколРезультатКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="ПротоколРезультатРасширеннаяПодсказка" id="18"/>
+								</LabelField>
+								<LabelField name="ПротоколОписание" id="19">
+									<DataPath>Протокол.Описание</DataPath>
+									<Width>60</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<ContextMenu name="ПротоколОписаниеКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="ПротоколОписаниеРасширеннаяПодсказка" id="21"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="СтраницаСтатусы" id="44">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выгрузка статусов</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="СтраницаСтатусыРасширеннаяПодсказка" id="45"/>
+					<ChildItems>
+						<Button name="ВыгрузитьСтатусы" id="35">
+							<Type>UsualButton</Type>
+							<CommandName>Form.Command.ВыгрузитьСтатусы</CommandName>
+							<ExtendedTooltip name="ВыгрузитьСтатусыРасширеннаяПодсказка" id="36"/>
+						</Button>
+						<InputField name="ТекстСтатусов" id="37">
+							<DataPath>ТекстСтатусов</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<TitleLocation>None</TitleLocation>
+							<Width>100</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Height>16</Height>
+							<MultiLine>true</MultiLine>
+							<ContextMenu name="ТекстСтатусовКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="ТекстСтатусовРасширеннаяПодсказка" id="39"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ЗагрузкаЗаявленийЭИОС</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="ТекстФайла" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Содержимое файла</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Итог" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Итог</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>200</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Протокол" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Протокол</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Идентификатор" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Идентификатор</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Результат" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Результат</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>20</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Описание" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Описание</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>300</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="ТекстСтатусов" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статусы для ЭИОС</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ВыбратьФайл" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать файл JSON</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать файл JSON</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыбратьФайл</Action>
+		</Command>
+		<Command name="Загрузить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить заявления</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить заявления</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Загрузить</Action>
+		</Command>
+		<Command name="ВыгрузитьСтатусы" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать статусы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать статусы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыгрузитьСтатусы</Action>
+		</Command>
+	</Commands>
+</Form>

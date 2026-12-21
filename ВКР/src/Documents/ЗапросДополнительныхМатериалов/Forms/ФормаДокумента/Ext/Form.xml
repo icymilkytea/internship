@@ -1,0 +1,208 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаНомерДата" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="8"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<Width>12</Width>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<Width>16</Width>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаРеквизиты" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа реквизиты</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаРеквизитыРасширеннаяПодсказка" id="26"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаСлева" id="21">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа слева</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСлеваРасширеннаяПодсказка" id="22"/>
+					<ChildItems>
+						<InputField name="Заявление" id="9">
+							<DataPath>Объект.Заявление</DataPath>
+							<Width>38</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="ЗаявлениеКонтекстноеМеню" id="10"/>
+							<ExtendedTooltip name="ЗаявлениеРасширеннаяПодсказка" id="11"/>
+							<Events>
+								<Event name="OnChange">ЗаявлениеПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="Обучающийся" id="12">
+							<DataPath>Объект.Обучающийся</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Width>38</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="ОбучающийсяКонтекстноеМеню" id="13"/>
+							<ExtendedTooltip name="ОбучающийсяРасширеннаяПодсказка" id="14"/>
+						</InputField>
+						<InputField name="ВидЗаявления" id="15">
+							<DataPath>Объект.ВидЗаявления</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<Width>38</Width>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<ContextMenu name="ВидЗаявленияКонтекстноеМеню" id="16"/>
+							<ExtendedTooltip name="ВидЗаявленияРасширеннаяПодсказка" id="17"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаСправа" id="23">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа справа</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСправаРасширеннаяПодсказка" id="24"/>
+					<ChildItems>
+						<InputField name="СрокПредоставления" id="18">
+							<DataPath>Объект.СрокПредоставления</DataPath>
+							<Width>16</Width>
+							<ContextMenu name="СрокПредоставленияКонтекстноеМеню" id="19"/>
+							<ExtendedTooltip name="СрокПредоставленияРасширеннаяПодсказка" id="20"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ДополнительныеМатериалы" id="38">
+			<Representation>List</Representation>
+			<HeightInTableRows>6</HeightInTableRows>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<DataPath>Объект.ДополнительныеМатериалы</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ДополнительныеМатериалыКонтекстноеМеню" id="39"/>
+			<AutoCommandBar name="ДополнительныеМатериалыКоманднаяПанель" id="40">
+				<ChildItems>
+					<Button name="ЗаполнитьПоТребованиям" id="36">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ЗаполнитьПоТребованиям</CommandName>
+						<ExtendedTooltip name="ЗаполнитьПоТребованиямРасширеннаяПодсказка" id="37"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ДополнительныеМатериалыРасширеннаяПодсказка" id="41"/>
+			<SearchStringAddition name="ДополнительныеМатериалыСтрокаПоиска" id="42">
+				<AdditionSource>
+					<Item>ДополнительныеМатериалы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ДополнительныеМатериалыСтрокаПоискаКонтекстноеМеню" id="43"/>
+				<ExtendedTooltip name="ДополнительныеМатериалыСтрокаПоискаРасширеннаяПодсказка" id="44"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ДополнительныеМатериалыСостояниеПросмотра" id="45">
+				<AdditionSource>
+					<Item>ДополнительныеМатериалы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ДополнительныеМатериалыСостояниеПросмотраКонтекстноеМеню" id="46"/>
+				<ExtendedTooltip name="ДополнительныеМатериалыСостояниеПросмотраРасширеннаяПодсказка" id="47"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ДополнительныеМатериалыУправлениеПоиском" id="48">
+				<AdditionSource>
+					<Item>ДополнительныеМатериалы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ДополнительныеМатериалыУправлениеПоискомКонтекстноеМеню" id="49"/>
+				<ExtendedTooltip name="ДополнительныеМатериалыУправлениеПоискомРасширеннаяПодсказка" id="50"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ДополнительныеМатериалыНомерСтроки" id="27">
+					<DataPath>Объект.ДополнительныеМатериалы.LineNumber</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>№</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДополнительныеМатериалыНомерСтрокиКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="ДополнительныеМатериалыНомерСтрокиРасширеннаяПодсказка" id="29"/>
+				</LabelField>
+				<InputField name="ДополнительныеМатериалыПриложения" id="30">
+					<DataPath>Объект.ДополнительныеМатериалы.Приложения</DataPath>
+					<Width>34</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ДополнительныеМатериалыПриложенияКонтекстноеМеню" id="31"/>
+					<ExtendedTooltip name="ДополнительныеМатериалыПриложенияРасширеннаяПодсказка" id="32"/>
+				</InputField>
+				<InputField name="ДополнительныеМатериалыПримечание" id="33">
+					<DataPath>Объект.ДополнительныеМатериалы.Примечание</DataPath>
+					<Width>30</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ДополнительныеМатериалыПримечаниеКонтекстноеМеню" id="34"/>
+					<ExtendedTooltip name="ДополнительныеМатериалыПримечаниеРасширеннаяПодсказка" id="35"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ЗапросДополнительныхМатериалов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьПоТребованиям" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить недостающими</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить обязательные приложения, которые еще не приняты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьПоТребованиям</Action>
+		</Command>
+	</Commands>
+</Form>

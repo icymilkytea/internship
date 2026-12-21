@@ -1,0 +1,267 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<Button name="Выполнить" id="1">
+			<Type>UsualButton</Type>
+			<DefaultButton>true</DefaultButton>
+			<CommandName>Form.Command.Выполнить</CommandName>
+			<ExtendedTooltip name="ВыполнитьРасширеннаяПодсказка" id="2"/>
+		</Button>
+		<LabelField name="Итог" id="3">
+			<DataPath>Итог</DataPath>
+			<TitleLocation>None</TitleLocation>
+			<ContextMenu name="ИтогКонтекстноеМеню" id="4"/>
+			<ExtendedTooltip name="ИтогРасширеннаяПодсказка" id="5"/>
+		</LabelField>
+		<Table name="Протокол" id="27">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<ReadOnly>true</ReadOnly>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<DataPath>Протокол</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПротоколКонтекстноеМеню" id="28"/>
+			<AutoCommandBar name="ПротоколКоманднаяПанель" id="29">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ПротоколРасширеннаяПодсказка" id="30"/>
+			<SearchStringAddition name="ПротоколСтрокаПоиска" id="31">
+				<AdditionSource>
+					<Item>Протокол</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПротоколСтрокаПоискаКонтекстноеМеню" id="32"/>
+				<ExtendedTooltip name="ПротоколСтрокаПоискаРасширеннаяПодсказка" id="33"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПротоколСостояниеПросмотра" id="34">
+				<AdditionSource>
+					<Item>Протокол</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПротоколСостояниеПросмотраКонтекстноеМеню" id="35"/>
+				<ExtendedTooltip name="ПротоколСостояниеПросмотраРасширеннаяПодсказка" id="36"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПротоколУправлениеПоиском" id="37">
+				<AdditionSource>
+					<Item>Протокол</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПротоколУправлениеПоискомКонтекстноеМеню" id="38"/>
+				<ExtendedTooltip name="ПротоколУправлениеПоискомРасширеннаяПодсказка" id="39"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ПротоколКод" id="6">
+					<DataPath>Протокол.Код</DataPath>
+					<Width>6</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ПротоколКодКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="ПротоколКодРасширеннаяПодсказка" id="8"/>
+				</LabelField>
+				<LabelField name="ПротоколМетод" id="9">
+					<DataPath>Протокол.Метод</DataPath>
+					<Width>18</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ПротоколМетодКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="ПротоколМетодРасширеннаяПодсказка" id="11"/>
+				</LabelField>
+				<LabelField name="ПротоколОписание" id="12">
+					<DataPath>Протокол.Описание</DataPath>
+					<Width>40</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ПротоколОписаниеКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="ПротоколОписаниеРасширеннаяПодсказка" id="14"/>
+				</LabelField>
+				<LabelField name="ПротоколОжидание" id="15">
+					<DataPath>Протокол.Ожидание</DataPath>
+					<Width>34</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ПротоколОжиданиеКонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="ПротоколОжиданиеРасширеннаяПодсказка" id="17"/>
+				</LabelField>
+				<LabelField name="ПротоколФакт" id="18">
+					<DataPath>Протокол.Факт</DataPath>
+					<Width>34</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ПротоколФактКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="ПротоколФактРасширеннаяПодсказка" id="20"/>
+				</LabelField>
+				<LabelField name="ПротоколРезультат" id="21">
+					<DataPath>Протокол.Результат</DataPath>
+					<Width>12</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ПротоколРезультатКонтекстноеМеню" id="22"/>
+					<ExtendedTooltip name="ПротоколРезультатРасширеннаяПодсказка" id="23"/>
+				</LabelField>
+				<LabelField name="ПротоколМиллисекунд" id="24">
+					<DataPath>Протокол.Миллисекунд</DataPath>
+					<Width>8</Width>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<ContextMenu name="ПротоколМиллисекундКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="ПротоколМиллисекундРасширеннаяПодсказка" id="26"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.Автотестирование</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Итог" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Итог</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>200</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Протокол" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Протокол</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Код" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Код</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>10</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Метод" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Метод</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>30</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Описание" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проверка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Ожидание" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ожидание</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>300</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Факт" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Факт</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>300</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Результат" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Результат</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>20</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Миллисекунд" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Время, мс</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Выполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить тесты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить автоматические тесты. Данные базы не изменяются</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыполнитьТесты</Action>
+		</Command>
+	</Commands>
+</Form>
